@@ -1,0 +1,5 @@
+{
+  "name": "tokyo-side-street",
+  "owner": { "name": "DaveRoze" },
+  "plugins": [{ "name": "tokyo-side-street", "source": "./" }]
+}
