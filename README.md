@@ -1,13 +1,13 @@
 # Tokyo side street
 
-A theme for the Claude desktop app. Your chat sits in the middle of a quiet Tokyo alley, with a noodle shop on one side, a bar on the other, and a black cat keeping watch. The scene and the app's colors follow your computer's clock.
+A theme for the Claude desktop app. Your chat sits in the middle of a quiet Tokyo alley, with a noodle shop on one side, a bar on the other, and a black cat keeping watch. The scene follows your computer's clock, and the app stays dark all day.
 
-| Time | Look | Shops | Colors |
-| --- | --- | --- | --- |
-| Morning, 6 to 10 am | Pink and gold sunrise | Shutters down | Light |
-| Day, 10 am to 5 pm | Blue sky and big white clouds | Open | Light |
-| Evening, 5 to 8 pm | Sunset at the end of the alley | Open | Dark |
-| Night, 8 pm to 6 am | Violet neon and light rain | Shutters down | Dark |
+| Time | Look | Shops |
+| --- | --- | --- |
+| Morning, 6 to 10 am | Pink and gold sunrise | Shutters down |
+| Day, 10 am to 5 pm | Blue sky and big white clouds | Open |
+| Evening, 5 to 8 pm | Sunset at the end of the alley | Open |
+| Night, 8 pm to 6 am | Violet neon and light rain | Shutters down |
 
 ## Install
 

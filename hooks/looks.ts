@@ -34,14 +34,14 @@ type Palette = {
 
 const PALETTES: Record<Hour, Palette> = {
   morning: {
-    mode: 'light', page: '#f3e4da', card: '#f9eee5', panel: '#fdf6ef', menu: '#fdf6ef',
-    text: '#33253a', text2: '#57455c', muted: '#6d5a70', accent: '#b8407c',
-    user: '#ffd9d2', userText: '#46202f', userBorder: '#d9778f', replyBorder: '#d9b9a8', glass: 0.74,
+    mode: 'dark', page: '#241a2b', card: '#2c2034', panel: '#33263c', menu: '#392b43',
+    text: '#fff1ea', text2: '#e6d2d2', muted: '#c4aeb8', accent: '#ff8fb0',
+    user: '#5c2c48', userText: '#ffe9e6', userBorder: '#ff9fb4', replyBorder: '#80586a', glass: 0.84,
   },
   day: {
-    mode: 'light', page: '#e4edf5', card: '#eff5fa', panel: '#f9fcfe', menu: '#f9fcfe',
-    text: '#1c2838', text2: '#3f4e62', muted: '#556478', accent: '#c02f7c',
-    user: '#cfe6fa', userText: '#12304c', userBorder: '#6aa6d8', replyBorder: '#b4cbdf', glass: 0.74,
+    mode: 'dark', page: '#141d2b', card: '#1a2536', panel: '#202d40', menu: '#263449',
+    text: '#eef5fd', text2: '#c9d6e6', muted: '#a3b4c9', accent: '#ff7fbe',
+    user: '#1f4468', userText: '#e6f3ff', userBorder: '#6ab4ee', replyBorder: '#46617e', glass: 0.84,
   },
   evening: {
     mode: 'dark', page: '#1d1222', card: '#25182b', panel: '#2c1d33', menu: '#322139',
